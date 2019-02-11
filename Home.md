@@ -459,8 +459,7 @@ You could try to install the mods and make sure to enable the "Install component
 If mods would use too much memory, they are added to the EndGroupInstall-key underneath the [Options]-section of the Setup.ini. The syntax is the same as for groups. Right before the component, the last group is closed, will be installed and a new group is opened. This way, WeiDU should free those used resources.
 
 #### BWS/AutoIt3 goes online
-
-The BWS will try to update the mods data when it starts a BWP install. This is done by looking for some files hosted in the internet. The BWS (which uses the AutoIt3.exe) will attempt to fetch these files from the servers and continue. No personal data is collected.
+No personal data is collected. Application has an autoupdate feature that will synchronize your local copy with the latest online version each time you run it. If you don't want updates when you modify BWS files, use "BWS-NoAutoUpdate.vbs" but not the new mod versions.
 
 #### How the download works
 
